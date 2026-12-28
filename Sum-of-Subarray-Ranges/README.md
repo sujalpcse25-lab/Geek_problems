@@ -3,6 +3,8 @@
 
 **Difficulty:** Medium
 
+**Problem Link:** [GeeksforGeeks - Sum of Subarray Ranges](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1)
+
 ## Problem
 Given an integer array `arr[]`, find the sum of the ranges of all possible non-empty subarrays.
 
@@ -36,4 +38,5 @@ arr = [1, 2, 3]
 ```
 
 **Explanation:**
+
 The sum of all subarray ranges is 0 + 0 + 0 + 1 + 1 + 2 = 4.
